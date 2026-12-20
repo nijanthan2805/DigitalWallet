@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/digital_wallet_db
+db.username=root
+db.password=Nijan@90
